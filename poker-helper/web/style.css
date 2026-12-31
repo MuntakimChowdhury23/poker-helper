@@ -1,0 +1,86 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #d9d9d9;
+    margin: 10px;
+}
+[hidden] {
+    display: none !important;
+}
+#page {
+    display: flex;
+    gap: 10px;
+    width: 1240px;
+    margin: auto;
+}
+#main, #side {
+    background-color: white;
+    border: 2px solid #555555;
+    padding: 10px;
+}
+#main { width: 880px; }
+#side { width: 320px; font-size: 14px; }
+h1 { margin: 0; font-size: 24px; }
+h2 { margin: 4px 0; font-size: 18px; }
+#top { display: flex; justify-content: space-between; }
+
+button {
+    font-size: 14px;
+    padding: 6px 14px;
+}
+.on { font-weight: bold; background-color: #b8cce4; }
+
+#area { position: relative; width: 880px; height: 450px; }
+#table {
+    position: absolute;
+    left: 130px;
+    top: 80px;
+    width: 600px;
+    height: 270px;
+    background-color: #2e7d45;
+    border: 14px solid #6b4423;
+    border-radius: 50%;
+}
+#board { position: absolute; left: 310px; top: 185px; display: flex; gap: 6px; }
+#pot { position: absolute; left: 345px; width: 200px; top: 262px; text-align: center; color: white; font-weight: bold; }
+.card {
+    width: 44px;
+    height: 62px;
+    background-color: white;
+    border: 1px solid black;
+    border-radius: 4px;
+    font-size: 18px;
+    font-weight: bold;
+    text-align: center;
+    line-height: 62px;
+}
+.redCard { color: #c00000; }
+.back { background-color: #2f4f8f; }
+.blank { background-color: transparent; border: 1px dashed #cccccc; }
+
+.seat {
+    position: absolute;
+    width: 130px;
+    height: 112px;
+    background-color: #f2f2f2;
+    border: 1px solid #555555;
+    text-align: center;
+    font-size: 12px;
+}
+.seat .cards { display: flex; justify-content: center; gap: 4px; height: 64px; }
+.myTurn { border: 3px solid #e0a000; }
+.folded { color: #999999; }
+.bet { position: absolute; width: 70px; text-align: center; color: white; font-size: 14px; }
+
+#gameControls { display: flex; justify-content: space-between; border-top: 1px solid #999999; }
+#betting { width: 420px; min-height: 170px; text-align: right; padding-top: 10px; }
+#slider { width: 100%; margin-bottom: 10px; }
+#deal, #fold, #call, #raise { font-size: 18px; padding: 10px 24px; }
+
+#manualControls { border-top: 1px solid #999999; }
+#form { display: grid; grid-template-columns: 1fr 1fr 1fr 1fr; gap: 8px; margin-bottom: 10px; font-size: 13px; }
+#form input, #form select { width: 95%; }
+
+#move { font-size: 24px; font-weight: bold; text-align: center; border: 2px solid black; padding: 6px; }
+table { width: 100%; border-collapse: collapse; }
+td { border: 1px solid #bbbbbb; padding: 2px 4px; }
+#history { height: 140px; overflow-y: auto; border: 1px solid #999999; padding: 4px; font-size: 12px; }

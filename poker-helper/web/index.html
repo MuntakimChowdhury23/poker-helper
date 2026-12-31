@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Poker Helper</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="page">
+  <div id="main">
+    <div id="top">
+      <h1>Poker Helper</h1>
+      <div>
+        <button id="gameTab">Game Mode</button>
+        <button id="manualTab">Manual Mode</button>
+      </div>
+    </div>
+
+    <div id="area">
+      <div id="table"></div>
+      <div id="seats"></div>
+      <div id="board"></div>
+      <div id="pot"></div>
+    </div>
+
+    <div id="gameControls">
+      <div id="options">
+        <p><label><input type="checkbox" id="showAdvice" checked> Show advice</label></p>
+        <p>Opponents:
+          <select id="opps"><option>1</option><option>2</option><option>3</option><option>4</option><option selected>5</option></select>
+        </p>
+        <p><button id="newTable">New Table</button></p>
+      </div>
+      <div id="betting">
+        <button id="deal">Deal Hand</button>
+        <div id="moves">
+          <div>
+            <button id="min">Min</button>
+            <button id="half">Half Pot</button>
+            <button id="full">Pot</button>
+            <button id="allIn">All In</button>
+          </div>
+          <p>Raise to: $<span id="amount">0</span></p>
+          <input type="range" id="slider">
+          <div>
+            <button id="fold">Fold</button>
+            <button id="call">Check</button>
+            <button id="raise">Raise</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="manualControls" hidden>
+      <p>Your cards: <select class="mine"></select> <select class="mine"></select></p>
+      <p>Board:
+        <select class="com"></select> <select class="com"></select> <select class="com"></select>
+        <select class="com"></select> <select class="com"></select>
+      </p>
+      <div id="form">
+        <label>Opponents <input type="number" id="mOpps" value="3"></label>
+        <label>Pot (with bets) <input type="number" id="mPot" value="300"></label>
+        <label>To call <input type="number" id="mCall" value="100"></label>
+        <label>Your stack <input type="number" id="mStack" value="10000"></label>
+        <label>Big blind <input type="number" id="mBig" value="100"></label>
+        <label>Your bet this round <input type="number" id="mBet" value="0"></label>
+        <label>Opponents have
+          <select id="mAct">
+            <option value="0">checked / not acted</option>
+            <option value="1">called</option>
+            <option value="2">bet or raised</option>
+          </select>
+        </label>
+      </div>
+      <button id="ask">Get Advice</button>
+      <button id="clear">Clear</button>
+    </div>
+  </div>
+
+  <div id="side">
+    <h2>Advice</h2>
+    <div id="advice"></div>
+    <div id="historyBox">
+      <h2>Hand History</h2>
+      <div id="history"></div>
+    </div>
+  </div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
